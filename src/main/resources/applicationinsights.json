@@ -1,0 +1,9 @@
+{
+  "selfDiagnostics": {
+    "destination": "console",
+    "level": "DEBUG"
+  },
+  "role": {
+    "name": "test-gateway"
+  }
+}
